@@ -1,0 +1,4 @@
+/skills/*.pdf
+/skills/build/
+/skills/release/
+__pycache__/
